@@ -9,7 +9,7 @@ performance, clean code, and business-oriented solutions.
 ---
 🐉 if you want something more detailed, look at my website. 🐉
 
-href="https://wa.me/5581994004936"  
+https://wa.me/5581994004936
 
  
 ---
