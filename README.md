@@ -9,8 +9,8 @@ performance, clean code, and business-oriented solutions.
 ---
 🐉 if you want something more detailed, look at my website. 🐉
 
- <a   href="https://daniel-william-desenvolvedor-full-s.vercel.app/">
-            https://daniel-william-desenvolvedor-full-s.vercel.app/
+ <a   
+  href="ddd">       
  </a>
  
 ---
