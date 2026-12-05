@@ -9,8 +9,8 @@ performance, clean code, and business-oriented solutions.
 ---
 🐉 if you want something more detailed, look at my website. 🐉
 
-<p align="left">
- <a href="https://wa.me/5581994004936">
+<a href="https://wa.me/5581994004936">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366.svg?style=for-the-badge&logo=WhatsApp&logoColor=white" />
   </a>
  
 ---
