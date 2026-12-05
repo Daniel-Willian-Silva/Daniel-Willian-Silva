@@ -9,9 +9,9 @@ performance, clean code, and business-oriented solutions.
 ---
 🐉 if you want something more detailed, look at my website. 🐉
 
- <a   
-  href="ddd">       
- </a>
+<p align="left">
+ <a href="https://wa.me/5581994004936">
+  </a>
  
 ---
  
