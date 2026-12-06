@@ -7,7 +7,7 @@ I’m a junior developer specialized in Python, working in backend development a
 performance, clean code, and business-oriented solutions.
 
 ---
-🐉 if you want something more detailed, look at my website. 🐉
+👾See my website in the portfolio below on Vercel.👾
 
  <a href="https://portifolio-daniel-willian-silva.vercel.app/">
     <img src="https://img.shields.io/badge/Vercel-000000.svg?style=for-the-badge&logo=Vercel&logoColor=white" />
