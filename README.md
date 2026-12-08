@@ -81,7 +81,7 @@ performance, clean code, and business-oriented solutions.
 <a href="https://github.com/Daniel-Willian-Silva/github-readme-stats">
   <img height=200 align="center" src="https://github-stats-extended.vercel.app/api?username=Daniel-Willian-Silva&show_icons=true&theme=tokyonight" alt="Github Status"/>
 </a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img height=200 align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=GabrielCaricchio&show_icons=true&theme=tokyonight&layout=compact&langs_count=8&card_width=360" alt="Github Top 8 Languages"/>
+<a href="https://github.com/Daniel-Willian-Silva/convoychat">
+  <img height=200 align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=Daniel-Willian-Silva&show_icons=true&theme=tokyonight&layout=compact&langs_count=8&card_width=360" alt="Github Top 8 Languages"/>
 </a> 
 </div>
