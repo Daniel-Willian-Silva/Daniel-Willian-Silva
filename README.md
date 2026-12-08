@@ -74,3 +74,14 @@ performance, clean code, and business-oriented solutions.
 
 > _"Code is not just about solving problems.  
 > It's about building solutions that scale, last, and generate real value."_
+
+<div>
+<h2>Status 📈</h2>
+
+<a href="https://github.com/Daniel-Willian-Silva/github-readme-stats">
+  <img height=200 align="center" src="https://github-stats-extended.vercel.app/api?username=Daniel-Willian-Silva&show_icons=true&theme=tokyonight" alt="Github Status"/>
+</a>
+<a href="https://github.com/anuraghazra/convoychat">
+  <img height=200 align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=GabrielCaricchio&show_icons=true&theme=tokyonight&layout=compact&langs_count=8&card_width=360" alt="Github Top 8 Languages"/>
+</a> 
+</div>
