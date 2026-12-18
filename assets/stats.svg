@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="GitHub stats and most used languages">
+  <rect width="1200" height="300" fill="#0b0b0b"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="10" y="10" width="575" height="280" rx="14" fill="#0b0b0b" stroke="#f59e0b"/>
+    <rect x="615" y="10" width="575" height="280" rx="14" fill="#0b0b0b" stroke="#f59e0b"/>
+
+    <text x="42" y="58" font-size="27" font-weight="700" fill="#f59e0b">Daniel Willian's GitHub Stats</text>
+    <g font-size="23" fill="#ffffff">
+      <text x="42" y="112">☆  Total Stars Earned:</text><text x="360" y="112" font-weight="700">0</text>
+      <text x="42" y="152">↻  Total Commits (last year):</text><text x="360" y="152" font-weight="700">66</text>
+      <text x="42" y="192">⑂  Total PRs:</text><text x="360" y="192" font-weight="700">2</text>
+      <text x="42" y="232">◎  Total Issues:</text><text x="360" y="232" font-weight="700">1</text>
+      <text x="42" y="272">▣  Contributed to (last year):</text><text x="360" y="272" font-weight="700">3</text>
+    </g>
+    <circle cx="500" cy="165" r="58" fill="none" stroke="#3a2a12" stroke-width="12"/>
+    <path d="M500 107 A58 58 0 0 1 548 132" fill="none" stroke="#f59e0b" stroke-width="12" stroke-linecap="round"/>
+    <text x="500" y="183" text-anchor="middle" font-size="44" font-weight="800" fill="#ffffff">C</text>
+
+    <text x="647" y="58" font-size="27" font-weight="700" fill="#f59e0b">Most Used Languages</text>
+    <g>
+      <rect x="647" y="82" width="511" height="18" rx="9" fill="#222222"/>
+      <rect x="647" y="82" width="201" height="18" fill="#a97bff"/>
+      <rect x="848" y="82" width="164" height="18" fill="#3178c6"/>
+      <rect x="1012" y="82" width="67" height="18" fill="#663399"/>
+      <rect x="1079" y="82" width="54" height="18" fill="#f1e05a"/>
+      <rect x="1133" y="82" width="24" height="18" fill="#e34c26"/>
+      <rect x="1157" y="82" width="1" height="18" fill="#5a6b7a"/>
+    </g>
+    <g font-size="23" fill="#ffffff">
+      <circle cx="660" cy="140" r="8" fill="#a97bff"/><text x="680" y="148">Kotlin 39.41%</text>
+      <circle cx="930" cy="140" r="8" fill="#f1e05a"/><text x="950" y="148">JavaScript 10.50%</text>
+      <circle cx="660" cy="190" r="8" fill="#3178c6"/><text x="680" y="198">TypeScript 32.11%</text>
+      <circle cx="930" cy="190" r="8" fill="#e34c26"/><text x="950" y="198">HTML 4.75%</text>
+      <circle cx="660" cy="240" r="8" fill="#663399"/><text x="680" y="248">CSS 13.20%</text>
+      <circle cx="930" cy="240" r="8" fill="#5a6b7a"/><text x="950" y="248">PureBasic 0.03%</text>
+    </g>
+  </g>
+</svg>

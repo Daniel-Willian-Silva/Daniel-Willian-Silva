@@ -73,9 +73,7 @@ My personal portfolio website, with an animated galaxy, an interactive 3D black 
 ## GitHub stats
 
 <p align="center">
-  <img width="49%" height="230" src="https://github-stats-extended.vercel.app/api?username=Daniel-Willian-Silva&show_icons=true&theme=dark&card_width=460&bg_color=0b0b0b&title_color=f59e0b&icon_color=f59e0b&text_color=ffffff&border_color=f59e0b" alt="GitHub stats" />
-  &nbsp;
-  <img width="49%" height="230" src="https://github-stats-extended.vercel.app/api/top-langs?username=Daniel-Willian-Silva&show_icons=true&theme=dark&layout=compact&langs_count=8&card_width=460&bg_color=0b0b0b&title_color=f59e0b&text_color=ffffff&border_color=f59e0b" alt="Most used languages" />
+  <img src="assets/stats.svg" alt="GitHub stats and most used languages" width="100%" />
 </p>
 
 <p align="center">
