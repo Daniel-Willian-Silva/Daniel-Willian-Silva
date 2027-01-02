@@ -19,20 +19,18 @@
     <text x="647" y="58" font-size="27" font-weight="700" fill="#f59e0b">Most Used Languages</text>
     <g>
       <rect x="647" y="82" width="511" height="18" rx="9" fill="#222222"/>
-      <rect x="647" y="82" width="201" height="18" fill="#a97bff"/>
-      <rect x="848" y="82" width="164" height="18" fill="#3178c6"/>
-      <rect x="1012" y="82" width="67" height="18" fill="#663399"/>
-      <rect x="1079" y="82" width="54" height="18" fill="#f1e05a"/>
-      <rect x="1133" y="82" width="24" height="18" fill="#e34c26"/>
-      <rect x="1157" y="82" width="1" height="18" fill="#5a6b7a"/>
+      <rect x="647" y="82" width="201.44" height="18" fill="#a97bff"/>
+      <rect x="848.44" y="82" width="164.13" height="18" fill="#3178c6"/>
+      <rect x="1012.57" y="82" width="67.45" height="18" fill="#663399"/>
+      <rect x="1080.02" y="82" width="53.71" height="18" fill="#f1e05a"/>
+      <rect x="1133.73" y="82" width="24.27" height="18" fill="#e34c26"/>
     </g>
     <g font-size="23" fill="#ffffff">
-      <circle cx="660" cy="140" r="8" fill="#a97bff"/><text x="680" y="148">Kotlin 39.41%</text>
-      <circle cx="930" cy="140" r="8" fill="#f1e05a"/><text x="950" y="148">JavaScript 10.50%</text>
-      <circle cx="660" cy="190" r="8" fill="#3178c6"/><text x="680" y="198">TypeScript 32.11%</text>
+      <circle cx="660" cy="140" r="8" fill="#a97bff"/><text x="680" y="148">Kotlin 39.42%</text>
+      <circle cx="930" cy="140" r="8" fill="#f1e05a"/><text x="950" y="148">JavaScript 10.51%</text>
+      <circle cx="660" cy="190" r="8" fill="#3178c6"/><text x="680" y="198">TypeScript 32.12%</text>
       <circle cx="930" cy="190" r="8" fill="#e34c26"/><text x="950" y="198">HTML 4.75%</text>
       <circle cx="660" cy="240" r="8" fill="#663399"/><text x="680" y="248">CSS 13.20%</text>
-      <circle cx="930" cy="240" r="8" fill="#5a6b7a"/><text x="950" y="248">PureBasic 0.03%</text>
     </g>
   </g>
 </svg>
